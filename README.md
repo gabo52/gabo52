@@ -31,6 +31,7 @@ I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train
 | 🧠 | **[Medical Flashcards with RAG](https://github.com/a20190202/PLN_Medical_Flashcard)** | Generates study flashcards from medical textbooks. Best setup scored **4.6/5** in a clinical evaluation. *Team of 5, first author of the report.* | LangChain · Ollama · Llama 2 · BioBERT · Next.js |
 | 💬 | **[Villaizan CMS](https://github.com/JuanAngelo1/DP2-Villaizan-CMS)** | CMS with a sentiment analysis service for customer comments. *Scrum Master and top contributor.* | Next.js · NestJS · Flask · Transformers · AWS |
 | 📋 | **[Project Management Platform](https://gabo52.github.io/en/#project-management-platform-t)** | Web app to manage software projects: charter, WBS, schedule, backlog, budget and risks. *Back-end & database lead, top contributor (team of 9). Private repo.* | Next.js · Express · MySQL · JWT |
+| 🛒 | **[E-commerce Sales System](https://gabo52.github.io/en/#ecommerce-sales-system-t)** | Sales management system with cart, order tracking, reviews and reports. *Full stack developer, top contributor (team of 5). Private repo.* | Java · JAX-WS · MySQL · C# |
 | 🎞️ | **[Video Frame Classifier](https://github.com/gabo52/Video-Frame-Classifier)** | Labels video frames with keyboard shortcuts to build datasets. | Next.js · Flask · OpenCV · pandas |
 | 🔬 | **[Pap Smear Analyzer](https://github.com/gabo52/PaperSmealWeb)** | Prototype that runs object detection on cytology images. | Next.js · Flask · YOLOv8 · OpenCV |
 
