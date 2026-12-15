@@ -33,7 +33,7 @@ I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train
 | 🔬 | **[Pap Smear Analyzer](https://github.com/gabo52/PaperSmealWeb)** | Prototype that runs object detection on cytology images. | Next.js · Flask · YOLOv8 · OpenCV |
 | 🎞️ | **[Video Frame Classifier](https://github.com/gabo52/Video-Frame-Classifier)** | Labels video frames with keyboard shortcuts to build datasets. | Next.js · Flask · OpenCV · pandas |
 | 📋 | **[Project Management Platform](https://gabo52.github.io/en/#project-management-platform-t)** | Web app to manage software projects: charter, WBS, schedule, backlog, budget and risks. *Back-end & database lead, top contributor (team of 9). Private repo.* | Next.js · Express · MySQL · JWT |
-| 🛒 | **[E-commerce Sales System](https://gabo52.github.io/en/#ecommerce-sales-system-t)** | Sales management system with cart, order tracking, reviews and reports. *Full stack developer, top contributor (team of 5). Private repo.* | Java · JAX-WS · MySQL · C# |
+| 🛒 | **[E-commerce Sales System](https://gabo52.github.io/en/#ecommerce-sales-system-t)** | Sales management system with cart, order tracking, reviews and reports. *Project lead and full stack developer, top contributor (team of 5). Private repo.* | Java · JAX-WS · MySQL · C# |
 
 ## 🛠️ Tech stack
 
