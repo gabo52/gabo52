@@ -13,7 +13,7 @@
 
 I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train deep learning models for healthcare and take them all the way to an application people can use: data, training, evaluation, API and interface.
 
-- 🫁 **Medical imaging** — lung ultrasound classification for rural Peru (my thesis) and explainability of mammography classifiers (poster at WAIMLAP 2026).
+- 🫁 **Medical imaging** — lung ultrasound classification for rural Peru (my thesis).
 - 🧠 **LLMs & RAG** — an OpenAI function-calling sales agent and medical flashcard generation grounded on textbooks.
 - ⚙️ **Automation** — PDF data extraction bots, web scraping and SAP automations at **PwC Peru**; AI training for 40+ colleagues.
 - 🎓 **Teaching** — teaching assistant at PUCP (2025–2026) for Machine Learning, Deep Learning, NLP and AI.
@@ -27,7 +27,6 @@ I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train
 
 | Research | Lab | Highlights |
 |---|---|---|
-| **Attribution maps in mammography classifiers** *(2026)* | Digital Signal Processing Lab, PUCP | ResNet-50, ConvNeXt-T, ViT-S and Mammo-CLIP on CBIS-DDSM (best AUC 0.785). Checked with Grad-CAM, Grad-CAM++ and Score-CAM whether maps point to the lesion; found the baseline relied on film-border shortcuts. **Poster at WAIMLAP 2026.** |
 | **Artifact segmentation in lung ultrasound** *(2025)* | Digital Signal Processing Lab, PUCP | U-Net, Attention U-Net and Multi Attention U-Net with PyTorch Lightning for the pleural line and A- and B-lines. |
 
 ## 🚀 Selected projects
