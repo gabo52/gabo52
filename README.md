@@ -13,16 +13,22 @@
 
 I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train deep learning models for healthcare and take them all the way to an application people can use: data, training, evaluation, API and interface.
 
-- 🫁 **Medical imaging** — lung ultrasound classification for rural Peru (my thesis).
-- 🧠 **LLMs & RAG** — medical flashcard generation grounded on textbooks.
+- 🫁 **Medical imaging** — lung ultrasound classification for rural Peru (my thesis) and explainability of mammography classifiers (poster at WAIMLAP 2026).
+- 🧠 **LLMs & RAG** — an OpenAI function-calling sales agent and medical flashcard generation grounded on textbooks.
 - ⚙️ **Automation** — PDF data extraction bots, web scraping and SAP automations at **PwC Peru**; AI training for 40+ colleagues.
-- 🎓 **Teaching** — teaching assistant at PUCP for Machine Learning, Deep Learning, NLP and AI.
+- 🎓 **Teaching** — teaching assistant at PUCP (2025–2026) for Machine Learning, Deep Learning, NLP and AI.
+- 🌎 **Languages** — Spanish (native), English (IELTS 6.5).
 
 ## 🔬 Featured research
 
 <a href="https://gabo52.github.io/en/#research">
   <img src="assets/thesis.svg" alt="Thesis: lung ultrasound classification for rural Peru. MobileNetV3 Small: 97.9% accuracy, 97.9% F1, 100% sensitivity, 95.7% specificity on a rural test set of 326 frames from 4 unseen patients." width="100%">
 </a>
+
+| Research | Lab | Highlights |
+|---|---|---|
+| **Attribution maps in mammography classifiers** *(2026)* | Digital Signal Processing Lab, PUCP | ResNet-50, ConvNeXt-T, ViT-S and Mammo-CLIP on CBIS-DDSM (best AUC 0.785). Checked with Grad-CAM, Grad-CAM++ and Score-CAM whether maps point to the lesion; found the baseline relied on film-border shortcuts. **Poster at WAIMLAP 2026.** |
+| **Artifact segmentation in lung ultrasound** *(2025)* | Digital Signal Processing Lab, PUCP | U-Net, Attention U-Net and Multi Attention U-Net with PyTorch Lightning for the pleural line and A- and B-lines. |
 
 ## 🚀 Selected projects
 
@@ -48,6 +54,12 @@ I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train
 ## 🏅 Certifications
 
 <a href="https://www.credly.com/badges/27444180-881a-44a1-9cfc-13461abb79be/public_url"><img alt="AWS Certified AI Practitioner" src="https://img.shields.io/badge/AWS_Certified-AI_Practitioner-FF9900?style=for-the-badge&labelColor=0b0f11"></a> <a href="https://gabo52.github.io/certs/Scrum_Fundamentals_Certified_1070013.pdf"><img alt="Scrum Fundamentals Certified" src="https://img.shields.io/badge/Scrum-Fundamentals_Certified-5fd4c3?style=for-the-badge&labelColor=0b0f11"></a> <img alt="Alteryx Foundation" src="https://img.shields.io/badge/Alteryx-Foundation-0078C0?style=for-the-badge&labelColor=0b0f11">
+
+## 🎤 Activities
+
+- **Staff and poster presenter** — WAIMLAP 2026.
+- **Speaker** — Winter Camp on Artificial Intelligence 2026, PUCP.
+- **Attendee** — Machine Learning Summer School 2025 (UCSP) · IEEE UFFC Latin American Ultrasonics Workshop 2026 (PUCP).
 
 ---
 
