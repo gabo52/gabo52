@@ -11,7 +11,7 @@
 
 ## 👋 About me
 
-I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train deep learning models for healthcare and take them all the way to an application people can use: data, training, evaluation, API and interface.
+I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train deep learning models for healthcare and take them all the way to a working application: data, training, evaluation, API and interface.
 
 - 🫁 **Medical imaging** — lung ultrasound classification for rural Peru (my thesis).
 - 🧠 **LLMs & RAG** — an OpenAI function-calling sales agent and medical flashcard generation grounded on textbooks.
@@ -22,7 +22,7 @@ I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train
 ## 🔬 Featured research
 
 <a href="https://gabo52.github.io/en/#research">
-  <img src="assets/thesis.svg" alt="Thesis: lung ultrasound classification for rural Peru. MobileNetV3 Small: 97.9% accuracy, 97.9% F1, 100% sensitivity, 95.7% specificity on a rural test set of 326 frames from 4 unseen patients." width="100%">
+  <img src="assets/thesis.svg" alt="Thesis: lung ultrasound classification for rural Peru. MobileNetV3 Small: 97.9% accuracy, 97.9% F1, 100% sensitivity, 95.7% specificity on a rural test set of 326 frames from 4 unseen patients (3 healthy, 1 diseased); preliminary result." width="100%">
 </a>
 
 | Research | Lab | Highlights |
@@ -33,14 +33,14 @@ I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train
 
 | | Project | What it does | Stack |
 |:-:|---|---|---|
-| 🛠️ | **[Messenger Sales Assistant](https://github.com/gabo52/ferreteria-chatbot)** | LLM agent that answers questions, checks real stock and takes orders on Messenger; prices and totals always come from the database. **28/28** correct conversations, 213 unit + 47 integration tests. [Video demo](https://drive.google.com/file/d/13NaPT7I4mlVcrnAAPxzxhSZ_nFPxX9Mt/view?usp=sharing). *Solo project, built as a technical assessment.* | Node.js · OpenAI function calling · Qdrant · MySQL |
+| 🛠️ | **[Messenger Sales Assistant](https://github.com/gabo52/ferreteria-chatbot)** | LLM agent that answers questions, checks price and stock and takes orders on Messenger; its tools never accept prices or totals from the model. **28/28** self-written test scenarios passed, 213 unit + 47 integration tests. [Video demo](https://drive.google.com/file/d/13NaPT7I4mlVcrnAAPxzxhSZ_nFPxX9Mt/view?usp=sharing). *Solo project, built as a technical assessment.* | Node.js · OpenAI function calling · Qdrant · MySQL |
 | ✈️ | **[SAFAGO](https://github.com/nazarethcr11/SAFAGO)** | AI travel recommender that suggests destinations by conversation and searches flights in real time. **[Live demo](https://safago-lilac.vercel.app)**. *Top contributor (team of 2): native OpenAI pipeline, flights and 67 tests.* | Next.js · OpenAI · SerpAPI · Vitest |
-| 🧠 | **[Medical Flashcards with RAG](https://github.com/gabo52/PLN_Medical_Flashcard)** | Generates study flashcards from medical textbooks. Best setup scored **4.6/5** in a clinical evaluation. *Team of 5, first author of the report.* | LangChain · Ollama · Llama 2 · BioBERT · Next.js |
-| 💬 | **[Villaizan CMS](https://github.com/JuanAngelo1/DP2-Villaizan-CMS)** | CMS with a sentiment analysis service for customer comments. *Scrum Master (organized the team in Jira) and top contributor.* | Next.js · NestJS · Flask · Transformers · AWS |
-| 🔬 | **[Pap Smear Analyzer](https://github.com/gabo52/pap-smear-analyzer)** | Prototype that runs object detection on cytology images. | Next.js · Flask · YOLOv8 · OpenCV |
+| 🧠 | **[Medical Flashcards with RAG](https://github.com/gabo52/PLN_Medical_Flashcard)** | Generates study flashcards from medical textbooks. Best setup tested scored **4.6/5** in a medical review of 5 topics. *Coursework, team of 5, first author of the report.* | LangChain · Ollama · Llama 2 · BioBERT · Next.js |
+| 💬 | **[Villaizan CMS](https://github.com/JuanAngelo1/DP2-Villaizan-CMS)** | CMS with a sentiment analysis service for customer comments. *Coursework. Scrum Master (organized the team in Jira); built the sentiment service.* | Next.js · NestJS · Flask · Transformers · AWS |
+| 🔬 | **[Pap Smear Analyzer](https://github.com/gabo52/pap-smear-analyzer)** | Prototype that runs object detection on cytology images. *The detector is not trained on cytology yet.* | Next.js · Flask · YOLOv8 · OpenCV |
 | 🎞️ | **[Video Frame Classifier](https://github.com/gabo52/Video-Frame-Classifier)** | Labels video frames with keyboard shortcuts to build datasets. | Next.js · Flask · OpenCV · pandas |
-| 📋 | **[Project Management Platform](https://gabo52.github.io/en/#project-management-platform-t)** | Web app to manage software projects: charter, WBS, schedule, backlog, budget and risks. *Back-end & database lead, top contributor (team of 9). Private repo.* | Next.js · Express · MySQL · JWT |
-| 🛒 | **[E-commerce Sales System](https://gabo52.github.io/en/#ecommerce-sales-system-t)** | Sales management system with cart, order tracking, reviews and reports. *Project lead and full stack developer, top contributor (team of 5). Private repo.* | Java · JAX-WS · MySQL · C# |
+| 📋 | **[Project Management Platform](https://gabo52.github.io/en/#project-management-platform-t)** | Web app to manage software projects: charter, WBS, schedule, backlog, budget and risks. *Coursework. Back-end & database lead (team of 9). Private repo.* | Next.js · Express · MySQL · JWT |
+| 🛒 | **[E-commerce Sales System](https://gabo52.github.io/en/#ecommerce-sales-system-t)** | Sales management system with cart, order tracking, reviews and reports. *Coursework. Project lead and full stack developer (team of 5). Private repo.* | Java · JAX-WS · MySQL · C# |
 
 ## 🛠️ Tech stack
 
