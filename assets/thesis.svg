@@ -20,7 +20,7 @@
   </g>
   <g>
     <rect x="598" y="120" width="262" height="120" rx="12" fill="#11171a" stroke="#222b2f"/>
-    <text x="620" y="186" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="44" fill="#5fd4c3">100%</text>
+    <text x="620" y="186" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="44" fill="#e4e9e7">100%</text>
     <text x="622" y="218" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#9aa6a3">Sensitivity</text>
   </g>
   <g>
@@ -29,7 +29,7 @@
     <text x="901" y="218" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="18" fill="#9aa6a3">Specificity</text>
   </g>
   <text x="40" y="282" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#9aa6a3">MobileNetV3 Small · 27 pretrained models compared · Grad-CAM · offline React + Flask app</text>
-  <text x="40" y="308" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#6c7875">Preliminary · rural test set: 326 frames from 4 unseen patients (3 healthy, 1 diseased), also used to pick the model</text>
+  <text x="40" y="308" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#9aa6a3">Preliminary · rural test set: 326 frames from 4 unseen patients (3 healthy, 1 diseased), also used to pick the model</text>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="329" rx="18" fill="none" stroke="#222b2f"/>
 </svg>

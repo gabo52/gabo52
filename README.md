@@ -1,23 +1,47 @@
 <a href="https://gabo52.github.io">
-  <img src="assets/banner.svg" alt="Gabriel Durán — Machine Learning Engineer. Deep learning for medical imaging, LLMs & RAG, automation." width="100%">
+  <img src="assets/banner.svg" alt="Gabriel Durán — AI & Machine Learning Engineer. LLM agents and RAG, deep learning for healthcare, automation." width="100%">
 </a>
 
 <p align="center">
   <a href="https://gabo52.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-gabo52.github.io-5fd4c3?style=for-the-badge&labelColor=0b0f11"></a>
   <a href="https://linkedin.com/in/gabrielduranr"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-gabrielduranr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0f11"></a>
   <a href="mailto:gabrielduranruiz@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-gabrielduranruiz-e4e9e7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0f11"></a>
-  <img alt="Open to work" src="https://img.shields.io/badge/Open_to-ML_%2F_AI_Engineer_roles-5fd4c3?style=for-the-badge&labelColor=0b0f11">
+  <img alt="Open to work" src="https://img.shields.io/badge/Open_to-junior_AI_%2F_ML_Engineer_roles-5fd4c3?style=for-the-badge&labelColor=0b0f11">
 </p>
 
 ## 👋 About me
 
-I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train deep learning models for healthcare and take them all the way to a working application: data, training, evaluation, API and interface.
+I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I build LLM agents and applications, and train deep learning models for healthcare. I take the idea all the way to a working app: data, model, evaluation, API and interface.
 
-- 🫁 **Medical imaging** — lung ultrasound classification for rural Peru (my thesis).
 - 🧠 **LLMs & RAG** — an OpenAI function-calling sales agent and medical flashcard generation grounded on textbooks.
+- 🫁 **Medical imaging** — lung ultrasound classification for rural Peru (my thesis).
 - ⚙️ **Automation** — PDF data extraction bots, web scraping and SAP automations at **PwC Peru**; AI training for 40+ colleagues.
 - 🎓 **Teaching** — teaching assistant at PUCP (2025–2026) for Machine Learning, Deep Learning, NLP and AI.
 - 🌎 **Languages** — Spanish (native), English (IELTS 6.5).
+
+## 🚀 Selected projects
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://safago-lilac.vercel.app"><img src="assets/safago.webp" alt="SAFAGO chat recommending Cancún and Punta Cana with estimated price, rating and tags." width="100%"></a></td>
+    <td width="50%"><a href="https://github.com/gabo52/PLN_Medical_Flashcard"><img src="assets/flashcards.webp" alt="Flashcard app showing generated questions about diabetes." width="100%"></a></td>
+  </tr>
+  <tr>
+    <td><b>SAFAGO</b> · <a href="https://safago-lilac.vercel.app">try the live demo</a><br><sub>Spanish UI. Prices and ratings are model estimates.</sub></td>
+    <td><b>Medical Flashcards with RAG</b> · <a href="https://github.com/gabo52/PLN_Medical_Flashcard">see the code</a><br><sub>Screenshot from the project report, 2025.</sub></td>
+  </tr>
+</table>
+
+| | Project | What it does | Stack |
+|:-:|---|---|---|
+| ✈️ | **[SAFAGO](https://github.com/nazarethcr11/SAFAGO)** | AI travel recommender that suggests destinations by conversation and searches flights in real time. **[Live demo](https://safago-lilac.vercel.app)**. *Top contributor (team of 2): native OpenAI pipeline, flights and 67 tests, with the help of Claude Code.* | Next.js · OpenAI · SerpAPI · Vitest |
+| 🛠️ | **[Messenger Sales Assistant](https://github.com/gabo52/ferreteria-chatbot)** | LLM agent that answers questions, checks price and stock and takes orders on Messenger; its tools never accept prices or totals from the model. **28/28** self-written test scenarios passed, 213 unit + 47 integration tests. [Video demo](https://drive.google.com/file/d/13NaPT7I4mlVcrnAAPxzxhSZ_nFPxX9Mt/view?usp=sharing). *Solo project, built as a technical assessment with the help of Claude Code.* | Node.js · OpenAI function calling · Qdrant · MySQL |
+| 🧠 | **[Medical Flashcards with RAG](https://github.com/gabo52/PLN_Medical_Flashcard)** | Generates study flashcards from medical textbooks. Best setup tested scored **4.6/5** in a medical review of 5 topics. *Coursework, team of 5, first author of the report.* | LangChain · Ollama · Llama 2 · BioBERT · Next.js |
+| 💬 | **[Villaizan CMS](https://github.com/JuanAngelo1/DP2-Villaizan-CMS)** | CMS with a sentiment analysis service for customer comments. *Coursework. Scrum Master (organized the team in Jira); built the sentiment service.* | Next.js · NestJS · Flask · Transformers · AWS |
+| 🔬 | **[Pap Smear Analyzer](https://github.com/gabo52/pap-smear-analyzer)** | Prototype that runs object detection on cytology images. *The detector is not trained on cytology yet.* | Next.js · Flask · YOLOv8 · OpenCV |
+| 🎞️ | **[Video Frame Classifier](https://github.com/gabo52/Video-Frame-Classifier)** | Labels video frames with keyboard shortcuts to build datasets. | Next.js · Flask · OpenCV · pandas |
+| 📋 | **[Project Management Platform](https://gabo52.github.io/en/#project-management-platform-t)** | Web app to manage software projects: charter, WBS, schedule, backlog, budget and risks. *Coursework. Back-end & database lead (team of 9). Private repo.* | Next.js · Express · MySQL · JWT |
+| 🛒 | **[E-commerce Sales System](https://gabo52.github.io/en/#ecommerce-sales-system-t)** | Sales management system with cart, order tracking, reviews and reports. *Coursework. Project lead and full stack developer (team of 5). Private repo.* | Java · JAX-WS · MySQL · C# |
 
 ## 🔬 Featured research
 
@@ -29,24 +53,11 @@ I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train
 |---|---|---|
 | **Artifact segmentation in lung ultrasound** *(2025)* | Digital Signal Processing Lab, PUCP | U-Net, Attention U-Net and Multi Attention U-Net with PyTorch Lightning for the pleural line and A- and B-lines. |
 
-## 🚀 Selected projects
-
-| | Project | What it does | Stack |
-|:-:|---|---|---|
-| 🛠️ | **[Messenger Sales Assistant](https://github.com/gabo52/ferreteria-chatbot)** | LLM agent that answers questions, checks price and stock and takes orders on Messenger; its tools never accept prices or totals from the model. **28/28** self-written test scenarios passed, 213 unit + 47 integration tests. [Video demo](https://drive.google.com/file/d/13NaPT7I4mlVcrnAAPxzxhSZ_nFPxX9Mt/view?usp=sharing). *Solo project, built as a technical assessment with the help of Claude Code.* | Node.js · OpenAI function calling · Qdrant · MySQL |
-| ✈️ | **[SAFAGO](https://github.com/nazarethcr11/SAFAGO)** | AI travel recommender that suggests destinations by conversation and searches flights in real time. **[Live demo](https://safago-lilac.vercel.app)**. *Top contributor (team of 2): native OpenAI pipeline, flights and 67 tests, with the help of Claude Code.* | Next.js · OpenAI · SerpAPI · Vitest |
-| 🧠 | **[Medical Flashcards with RAG](https://github.com/gabo52/PLN_Medical_Flashcard)** | Generates study flashcards from medical textbooks. Best setup tested scored **4.6/5** in a medical review of 5 topics. *Coursework, team of 5, first author of the report.* | LangChain · Ollama · Llama 2 · BioBERT · Next.js |
-| 💬 | **[Villaizan CMS](https://github.com/JuanAngelo1/DP2-Villaizan-CMS)** | CMS with a sentiment analysis service for customer comments. *Coursework. Scrum Master (organized the team in Jira); built the sentiment service.* | Next.js · NestJS · Flask · Transformers · AWS |
-| 🔬 | **[Pap Smear Analyzer](https://github.com/gabo52/pap-smear-analyzer)** | Prototype that runs object detection on cytology images. *The detector is not trained on cytology yet.* | Next.js · Flask · YOLOv8 · OpenCV |
-| 🎞️ | **[Video Frame Classifier](https://github.com/gabo52/Video-Frame-Classifier)** | Labels video frames with keyboard shortcuts to build datasets. | Next.js · Flask · OpenCV · pandas |
-| 📋 | **[Project Management Platform](https://gabo52.github.io/en/#project-management-platform-t)** | Web app to manage software projects: charter, WBS, schedule, backlog, budget and risks. *Coursework. Back-end & database lead (team of 9). Private repo.* | Next.js · Express · MySQL · JWT |
-| 🛒 | **[E-commerce Sales System](https://gabo52.github.io/en/#ecommerce-sales-system-t)** | Sales management system with cart, order tracking, reviews and reports. *Coursework. Project lead and full stack developer (team of 5). Private repo.* | Java · JAX-WS · MySQL · C# |
-
 ## 🛠️ Tech stack
 
-**ML & deep learning**<br> <img alt="Python" src="https://img.shields.io/badge/Python-0b0f11?style=flat-square&logo=python&logoColor=3776AB"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0b0f11?style=flat-square&logo=pytorch&logoColor=EE4C2C"> <img alt="PyTorch Lightning" src="https://img.shields.io/badge/Lightning-0b0f11?style=flat-square&logo=lightning&logoColor=792EE5"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0b0f11?style=flat-square&logo=scikitlearn&logoColor=F7931E"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0b0f11?style=flat-square&logo=opencv&logoColor=5C3EE8"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0b0f11?style=flat-square&logo=numpy&logoColor=4DABCF"> <img alt="pandas" src="https://img.shields.io/badge/pandas-0b0f11?style=flat-square&logo=pandas&logoColor=E70488">
-
 **LLMs & NLP**<br> <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-0b0f11?style=flat-square&logo=openai&logoColor=white"> <img alt="Qdrant" src="https://img.shields.io/badge/Qdrant-0b0f11?style=flat-square&logoColor=DC244C"> <img alt="LangChain" src="https://img.shields.io/badge/LangChain-0b0f11?style=flat-square&logo=langchain&logoColor=5fd4c3"> <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-0b0f11?style=flat-square&logo=huggingface&logoColor=FFD21E"> <img alt="Ollama" src="https://img.shields.io/badge/Ollama-0b0f11?style=flat-square&logo=ollama&logoColor=white">
+
+**ML & deep learning**<br> <img alt="Python" src="https://img.shields.io/badge/Python-0b0f11?style=flat-square&logo=python&logoColor=3776AB"> <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-0b0f11?style=flat-square&logo=pytorch&logoColor=EE4C2C"> <img alt="PyTorch Lightning" src="https://img.shields.io/badge/Lightning-0b0f11?style=flat-square&logo=lightning&logoColor=792EE5"> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0b0f11?style=flat-square&logo=scikitlearn&logoColor=F7931E"> <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-0b0f11?style=flat-square&logo=opencv&logoColor=5C3EE8"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0b0f11?style=flat-square&logo=numpy&logoColor=4DABCF"> <img alt="pandas" src="https://img.shields.io/badge/pandas-0b0f11?style=flat-square&logo=pandas&logoColor=E70488">
 
 **Development & deployment**<br> <img alt="Flask" src="https://img.shields.io/badge/Flask-0b0f11?style=flat-square&logo=flask&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-0b0f11?style=flat-square&logo=react&logoColor=61DAFB"> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0b0f11?style=flat-square&logo=nextdotjs&logoColor=white"> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-0b0f11?style=flat-square&logo=nestjs&logoColor=E0234E"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0b0f11?style=flat-square&logo=typescript&logoColor=3178C6"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-0b0f11?style=flat-square&logo=springboot&logoColor=6DB33F"> <img alt="AWS" src="https://img.shields.io/badge/AWS-FF9900?style=flat-square"> <img alt="SQL" src="https://img.shields.io/badge/SQL-0b0f11?style=flat-square&logo=postgresql&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-0b0f11?style=flat-square&logo=git&logoColor=F05032">
 
@@ -62,4 +73,4 @@ I'm a Computer Engineering graduate from **PUCP** (top 20% of my class). I train
 
 ---
 
-<p align="center"><sub>🇵🇪 Ingeniero informático (PUCP) enfocado en Machine Learning para salud · Portafolio en español e inglés en <a href="https://gabo52.github.io">gabo52.github.io</a></sub></p>
+<p align="center"><sub>🇵🇪 Ingeniero informático (PUCP) enfocado en IA: agentes con LLMs y deep learning para salud · Portafolio en español e inglés en <a href="https://gabo52.github.io">gabo52.github.io</a></sub></p>
